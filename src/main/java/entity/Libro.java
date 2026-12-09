@@ -21,11 +21,18 @@ public class Libro {
     @Column(name= "tituloLibro",nullable = false)
     private String titulo;
 
-
+    @Column(name = "isbn")
     private String isbn;
 
-
+    @Column(name = "anioPublicacion")
     private Integer anioPublicacion;
 
+    @ManyToOne
+    @JoinColumn(name = "autor_id")
+    private Autor autor;
+
+    @ManyToOne
+    @JoinColumn(name = "editorial_id")
+    private Editorial editorial;
 
 }
