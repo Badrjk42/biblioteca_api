@@ -1,0 +1,31 @@
+package com.biblioteca_api.java.entity;
+
+
+/**
+ *Un libro se puede prestar muchas veces, por lo tanto aparece en varios prestamos
+ */
+import jakarta.persistence.*;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data //Define getters y setters
+@Entity //Hace que la clase de java  se corresponda con la tabla de la base de datos
+@NoArgsConstructor
+@AllArgsConstructor
+public class Libro {
+    @Id //Clave primaria
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+
+    @Column(name= "tituloLibro",nullable = false)
+    private String titulo;
+
+
+    private String isbn;
+
+
+    private Integer anioPublicacion;
+
+
+}
