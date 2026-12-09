@@ -27,5 +27,13 @@ public class Libro {
 
     private Integer anioPublicacion;
 
+    @ManyToOne
+    @JoinColumn(name = "autor_id")
+    private Autor autor;
+
+    @ManyToOne
+    @JoinColumn(name = "editorial_id")
+    private Editorial editorial;
+
 
 }

@@ -19,8 +19,8 @@ public class Socio {
     private String nombre;
 
 
-    @Column(name= "mail",nullable = false)
-    private String mail;
+    @Column(name= "email",nullable = false)
+    private String email;
 
 
     @Column(name= "telefono",nullable = false)
