@@ -20,5 +20,8 @@ public class Autor {
     @Column(name="nacionalidad")
     private String nacionalidad;
 
+    @ManyToOne
+    @JoinColumn(name = "editorial_id")
+    private Editorial editorial;
 
 }

@@ -19,7 +19,10 @@ public class Editorial {
     @Column(name = "direccion")
     private String direccion;
 
-
+    @OneToMany
+    @JoinColumn(name = "libro_id")
+    private Libro libro;
+    
 
 
 }
