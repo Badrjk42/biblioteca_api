@@ -35,4 +35,5 @@ public class Libro {
     @JoinColumn(name = "editorial_id")
     private Editorial editorial;
 
+
 }
