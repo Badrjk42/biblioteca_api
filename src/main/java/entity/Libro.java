@@ -26,7 +26,7 @@ public class Libro {
 
     @Column(name = "anioPublicacion")
     private Integer anioPublicacion;
-    
+
 
     @ManyToOne
     @JoinColumn(name = "autor_id")
