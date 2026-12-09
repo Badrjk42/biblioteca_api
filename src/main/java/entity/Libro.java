@@ -21,10 +21,10 @@ public class Libro {
     @Column(name= "tituloLibro",nullable = false)
     private String titulo;
 
-
+    @Column(name = "isbn")
     private String isbn;
 
-
+    @Column(name = "anioPublicacion")
     private Integer anioPublicacion;
 
     @ManyToOne
