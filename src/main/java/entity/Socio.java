@@ -1,9 +1,13 @@
 package entity;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
+
+import java.util.ArrayList;
+import java.util.List;
 
 
 @Data //Define getters y setters
@@ -25,5 +29,10 @@ public class Socio {
 
     @Column(name= "telefono",nullable = false)
     private int telefono;
+
+
+    @JsonIgnore
+    @OneToMany(mappedBy = "socio")
+    private List<Prestamo> prestamos = new ArrayList<>();
 
 }

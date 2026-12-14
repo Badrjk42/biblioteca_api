@@ -22,6 +22,9 @@ public class Editorial {
     @Column(name = "direccion")
     private String direccion;
 
+    @OneToMany(mappedBy = "editorial")
+    private List<Libro> libros = new ArrayList<>();
+
     @OneToMany
     @JoinColumn(name = "libro_id")
     private List<Libro> libro=new ArrayList<>();

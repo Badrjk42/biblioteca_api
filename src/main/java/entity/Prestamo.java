@@ -16,15 +16,16 @@ public class Prestamo {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @Column(name= "FechaPrestamo",nullable = false)
     private LocalDate fechaPrestamo;
-
-    @Column(name="FechaPrestamo", nullable =false)
     private LocalDate fechaDevolucion;
 
     @ManyToOne
-    @JoinColumn(name="libro_id")
+    @JoinColumn(name = "libro_id")
     private Libro libro;
+
+    @ManyToOne
+    @JoinColumn(name = "socio_id")
+    private Socio socio;
 
     @ManyToOne
     @JoinColumn(name="socio_id")
