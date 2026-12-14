@@ -26,4 +26,8 @@ public class Socio {
     @Column(name= "telefono",nullable = false)
     private int telefono;
 
+    @OneToMany
+    @JoinColumn(name = "prestamo_id")
+    private Prestamo prestamo;
+
 }
