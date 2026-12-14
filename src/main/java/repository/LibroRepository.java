@@ -15,6 +15,7 @@ public interface LibroRepository extends JpaRepository<Libro, Long> {
     
     /*@Query(name = "SELECT * from Libro WHERE autor = :autor")
     List<Libro> listaLibrosPorAutor(@Param("autor") String nombre);*/
+    dsdsdsds
 
     List<Libro> findByAutorId(Long autor_id);
     
