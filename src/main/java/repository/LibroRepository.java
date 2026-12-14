@@ -12,7 +12,6 @@ import java.util.List;
 @Repository
 public interface LibroRepository extends JpaRepository<Libro, Long> {
     List<Libro> findByTituloContainingIgnoreCase(String titulo);
-    List<Libro> findByAutorId(Long autorId);
     
     /*@Query(name = "SELECT * from Libro WHERE autor = :autor")
     List<Libro> listaLibrosPorAutor(@Param("autor") String nombre);*/
