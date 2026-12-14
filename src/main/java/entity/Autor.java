@@ -25,5 +25,9 @@ public class Autor {
     @OneToMany
     private List<Libro> libros = new ArrayList<>();
 
+    @ManyToOne
+    @JoinColumn(name = "editorial_id")
+    private Editorial editorial;
+
 
 }

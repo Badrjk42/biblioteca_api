@@ -26,7 +26,4 @@ public class Prestamo {
     @ManyToOne
     @JoinColumn(name = "socio_id")
     private Socio socio;
-
-
-
 }
