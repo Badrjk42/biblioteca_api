@@ -24,4 +24,5 @@ public class Autor {
     @JoinColumn(name = "editorial_id")
     private Editorial editorial;
 
+
 }
