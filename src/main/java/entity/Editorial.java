@@ -22,7 +22,7 @@ public class Editorial {
     @OneToMany
     @JoinColumn(name = "libro_id")
     private Libro libro;
-    
+
 
 
 }
