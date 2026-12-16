@@ -7,5 +7,6 @@ import org.springframework.stereotype.Repository;
 @Repository
 public interface EditorialRepository extends JpaRepository<Editorial, Long> {
     
-}
+
+
 
