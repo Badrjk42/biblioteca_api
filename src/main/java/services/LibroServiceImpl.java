@@ -32,21 +32,26 @@ public class LibroServiceImpl implements LibroService {
 
     @Override
     public Libro guardar(Libro libro) {
-        return null;
+        return libroRepository.save(libro);
     }
 
     @Override
     public void eliminar(Long id) {
-
+        Optional<Libro> libro=libroRepository.findById(id);
+        if(libro.isEmpty()){
+            return;
+        }else{
+            libroRepository.delete(libro.get());
+        }
     }
 
     @Override
     public List<Libro> buscarPorTitulo(String titulo) {
-        return List.of();
+        return libroRepository.findByTituloContainingIgnoreCase(titulo);
     }
 
     @Override
     public List<Libro> buscarPorAutor(Long autorId) {
-        return List.of();
+        return libroRepository.findByAutorId(autorId);
     }
 }
